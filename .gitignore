@@ -1,0 +1,12 @@
+kit.tar.gz
+post-x-the-agent-builds-a-game-from-20261201-0800-kit/
+competition.json
+me.json
+playcode0.json
+press-manifest.json
+press-llms.txt
+makefun-card-16x9-transparent.webm
+JetBrainsMono-Bold.ttf
+out/
+*.mp4
+!agent-game-video.mp4
